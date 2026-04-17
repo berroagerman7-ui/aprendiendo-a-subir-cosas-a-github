@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TecnoShop | Tienda Informática</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container nav">
+      <h1 class="logo">Tecno<span>Shop</span></h1>
+
+      <div class="search">
+        <input type="text" placeholder="Buscar productos..." />
+        <button>Buscar</button>
+      </div>
+
+      <nav class="menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#productos">Productos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <a class="cart-icon" href="#carrito">🛒</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="container hero-content">
+      <div>
+        <h2>Todo lo que necesitas para tu PC</h2>
+        <p>
+          Compra laptops, PCs, monitores y accesorios con garantía y envío rápido.
+        </p>
+
+        <div class="hero-buttons">
+          <a class="btn" href="#productos">Ver productos</a>
+          <a class="btn btn-outline" href="#carrito">Ver carrito</a>
+        </div>
+      </div>
+
+      <div class="hero-box">
+        <h3>🔥 Laptop Gamer</h3>
+        <p>Core i7, 16GB RAM, 512GB SSD</p>
+        <span class="price">$1,150</span>
+        <a class="btn" href="producto.html">Ver detalles</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIAS -->
+  <section class="section" id="categorias">
+    <div class="container">
+      <h2 class="title">Categorías</h2>
+
+      <div class="categories">
+        <a class="cat" href="#productos">💻 Laptops</a>
+        <a class="cat" href="#productos">🖥 PCs</a>
+        <a class="cat" href="#productos">🖨 Impresoras</a>
+        <a class="cat" href="#productos">🖱 Accesorios</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTOS -->
+  <section class="section" id="productos">
+    <div class="container">
+      <h2 class="title">Productos</h2>
+
+      <div class="grid">
+
+        <!-- Producto 1 -->
+        <div class="card">
+          <img class="product-img" src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=60" alt="Laptop" />
+          <div class="tag">Nuevo</div>
+          <h3>Laptop HP</h3>
+          <p>Core i5, 8GB RAM, 256GB SSD</p>
+          <span class="price">$650</span>
+          <a class="btn-card" href="producto.html">Ver detalles</a>
+        </div>
+
+        <!-- Producto 2 -->
+        <div class="card">
+          <img class="product-img" src="https://images.unsplash.com/photo-1587202372775-e229f172b9d3?auto=format&fit=crop&w=800&q=60" alt="PC" />
+          <div class="tag">Top</div>
+          <h3>PC de Escritorio</h3>
+          <p>Ryzen 5, 16GB RAM, 1TB HDD</p>
+          <span class="price">$720</span>
+          <a class="btn-card" href="producto.html">Ver detalles</a>
+        </div>
+
+        <!-- Producto 3 -->
+        <div class="card">
+          <img class="product-img" src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?auto=format&fit=crop&w=800&q=60" alt="Monitor" />
+          <div class="tag">Oferta</div>
+          <h3>Monitor 24"</h3>
+          <p>Full HD, 75Hz, HDMI</p>
+          <span class="price">$145</span>
+          <a class="btn-card" href="producto.html">Ver detalles</a>
+        </div>
+
+        <!-- Producto 4 -->
+        <div class="card">
+          <img class="product-img" src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=60" alt="Teclado" />
+          <div class="tag">Oferta</div>
+          <h3>Teclado Mecánico</h3>
+          <p>RGB, switches azules</p>
+          <span class="price">$40</span>
+          <a class="btn-card" href="producto.html">Ver detalles</a>
+        </div>
+
+        <!-- Producto 5 -->
+        <div class="card">
+          <img class="product-img" src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=800&q=60" alt="Mouse" />
+          <div class="tag">Nuevo</div>
+          <h3>Mouse Gamer</h3>
+          <p>7200 DPI, RGB, USB</p>
+          <span class="price">$25</span>
+          <a class="btn-card" href="producto.html">Ver detalles</a>
+        </div>
+
+        <!-- Producto 6 -->
+        <div class="card">
+          <img class="product-img" src="https://images.unsplash.com/photo-1612810436541-3363d3b7b8b5?auto=format&fit=crop&w=800&q=60" alt="Impresora" />
+          <div class="tag">Top</div>
+          <h3>Impresora Epson</h3>
+          <p>Multifunción, WiFi, Color</p>
+          <span class="price">$120</span>
+          <a class="btn-card" href="producto.html">Ver detalles</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CARRITO (VISUAL) -->
+  <section class="section cart" id="carrito">
+    <div class="container">
+      <h2 class="title">🛒 Carrito (visual)</h2>
+
+      <div class="cart-box">
+        <div class="cart-item">
+          <p><strong>Laptop HP</strong></p>
+          <span>$650</span>
+        </div>
+
+        <div class="cart-item">
+          <p><strong>Monitor 24"</strong></p>
+          <span>$145</span>
+        </div>
+
+        <hr />
+
+        <div class="cart-total">
+          <p><strong>Total:</strong></p>
+          <span><strong>$795</strong></span>
+        </div>
+
+        <button class="btn">Finalizar compra</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section" id="contacto">
+    <div class="container">
+      <h2 class="title">Contacto</h2>
+
+      <form class="form">
+        <input type="text" placeholder="Nombre" required />
+        <input type="email" placeholder="Correo" required />
+        <textarea placeholder="Escribe tu mensaje..." required></textarea>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- BOTON WHATSAPP -->
+  <a class="whatsapp" href="https://wa.me/18090000000" target="_blank">💬</a>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 TecnoShop - Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
